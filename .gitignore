@@ -31,3 +31,13 @@ build/
 
 ### VS Code ###
 .vscode/
+.env
+.venv/
+
+86.1009.*/
+
+.cursor/
+
+*.egg-info/
+
+__pycache__/
